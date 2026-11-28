@@ -5,10 +5,10 @@
 
   const DICT = {
     tr: {
-      appVersion: "v3.0.0",
-      pageTitle: "KASA 120D — Canlı Esnaf Hesap Makinesi & Hikâye Oyunu",
+      appVersion: "v4.0.0",
+      pageTitle: "KASA 120D — 2D Çizgi Roman Esnaf Hesap Makinesi & Hikâye Oyunu",
       brandTitle: "Esnaf Hesap Makinesi",
-      brandSubtitle: "KASA 120D · Canlı Hikâye & Atölye",
+      brandSubtitle: "KASA 120D · 2D Hikâye & Atölye",
       brandSpec: "12 Haneli Masaüstü",
       modeStory: "Hikâye",
       modeDojo: "Atölye",
@@ -60,7 +60,7 @@
       guideNote: "<strong>Klavye kısayolları:</strong> Rakamlar, <code>+ - * /</code>, <code>Enter</code> (=), <code>%</code>, <code>Backspace</code> (▶), <code>Delete</code> (CE), <code>Esc</code> (AC). Oyun modunda <code>Space</code> sonucu teslim eder.",
 
       // Story UI
-      hubBadge: "KASA 120D v3 · CANLI SAHNE · 5 BÖLÜM · TR / EN",
+      hubBadge: "KASA 120D v4 · 2D ÇİZGİ ROMAN · 5 BÖLÜM · TR / EN",
       gameTitle: "KASA 120D: Bir Kuruşun Kaderi",
       gameTagline: "Kasaya gelen teyzelerden mafya bodrumuna, CERN çarpıştırıcısından uzay-zaman bükülmesine uzanan; gerçek hesap makinesi ustalığını öğreten 5 bölümlük canlı hikâye.",
       btnStartStory: "Hikâyeye Başla",
@@ -125,10 +125,10 @@
     },
 
     en: {
-      appVersion: "v3.0.0",
-      pageTitle: "CALC 120D — Live Shop Calculator & Story Game",
+      appVersion: "v4.0.0",
+      pageTitle: "CALC 120D — 2D Graphic Novel Shop Calculator & Story Game",
       brandTitle: "Shop Calculator",
-      brandSubtitle: "CALC 120D · Live Story & Dojo",
+      brandSubtitle: "CALC 120D · 2D Story & Dojo",
       brandSpec: "12-Digit Desktop",
       modeStory: "Story",
       modeDojo: "Dojo",
@@ -180,7 +180,7 @@
       guideNote: "<strong>Keyboard shortcuts:</strong> Digits, <code>+ - * /</code>, <code>Enter</code> (=), <code>%</code>, <code>Backspace</code> (▶), <code>Delete</code> (CE), <code>Esc</code> (AC). Press <code>Space</code> in game modes to submit.",
 
       // Story UI
-      hubBadge: "CALC 120D v3 · LIVE STAGE · 5 EPISODES · TR / EN",
+      hubBadge: "CALC 120D v4 · 2D GRAPHIC NOVEL · 5 EPISODES · TR / EN",
       gameTitle: "CALC 120D: The Fate of One Cent",
       gameTagline: "A live-stage 5-episode absurd thriller teaching real desktop calculator mastery — from neighborhood regulars to mafia basements, CERN, and spacetime.",
       btnStartStory: "Start Story",

@@ -1483,7 +1483,7 @@
           type: "master",
           isTwist: true,
           theme: "spacetime-rift",
-          backdrop: "master-dojo",
+          backdrop: "spacetime-rift",
           mood: "master",
           portrait: "master_future",
           quote: {
